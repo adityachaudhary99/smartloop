@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+demo/*.mp4
+demo/frames/
+node_modules/
