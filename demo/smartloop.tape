@@ -1,26 +1,24 @@
-Output smartloop.gif
-Set Width 1100
-Set Height 720
-Set FontSize 19
+Output hero.gif
+Set Width 1200
+Set Height 760
+Set FontSize 15
 Set Theme "Dracula"
-Set Padding 24
-Set TypingSpeed 50ms
+Set Padding 16
+Set TypingSpeed 55ms
 Hide
-Type "mkdir -p ~/.claude && cd /mnt/c/Users/adity/Documents/projects/smartloop-md && clear"
+Type "cd /mnt/c/Users/adity/AppData/Local/Temp/sl-demo && clear && shopt -s expand_aliases && alias claude='/mnt/c/Users/adity/.local/bin/claude.exe'"
 Enter
 Show
-Sleep 600ms
-Type "# Claude Code /loop just re-runs a prompt. SmartLoop makes it THINK."
+Sleep 800ms
+Type "claude"
 Enter
-Sleep 1200ms
-Type "cp loop.md ~/.claude/loop.md      # one file -- thats the whole install"
+Sleep 14s
 Enter
-Sleep 900ms
-Type "sed -n 1,24p ~/.claude/loop.md    # the prompt that makes /loop smart"
+Sleep 9s
+Type "/loop"
 Enter
-Sleep 4s
-Type "# now bare /loop: loads this projects memory, picks the next step,"
-Enter
-Type "# does safe work, ASKS before anything risky, stops when done."
-Enter
-Sleep 2500ms
+Sleep 40s
+Screenshot loop1.png
+Sleep 30s
+Screenshot loop2.png
+Sleep 5s
